@@ -18,6 +18,16 @@
         ".claude/worktrees/web-edits/website/preview.sh"
       ],
       "port": 8010
+    },
+    {
+      "name": "website-agent-sdk",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "NO_OPEN=1",
+        "PORT=8020",
+        ".claude/worktrees/agent-sdk-ea2d35/website/preview.sh"
+      ],
+      "port": 8020
     }
   ]
 }
